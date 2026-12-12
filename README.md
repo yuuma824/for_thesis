@@ -31,5 +31,5 @@
 - **概要**: 座席数 100 席の便に対し、搭乗率 90% の確率的な到着人数を二項分布（`np.random.binomial`）で 10,000 回サンプリングし、販売枚数（100〜120 枚）ごとの期待利益を評価するシミュレーションです。運賃収入（10,000 円/枚）から搭乗拒否時の補償コスト（30,000 円/人）を差し引き、期待利益を最大化する販売枚数（110 枚 / 約 1,077,080 円）を算出・可視化しています。
 
 - **実行結果**:
-![Airline Overbooking Simulation](Airline_Overbooking_Simulation_(Monte_Carlo).png)
+![Airline Overbooking Simulation](images/Airline_Overbooking_Simulation_(Monte_Carlo).png)
 
