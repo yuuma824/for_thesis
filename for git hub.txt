@@ -1,0 +1,36 @@
+基本の追加、コメントの仕方
+git add "Airline_Overbooking_Simulation_(Monte_Carlo)_self.py"
+git commit -m "コードを追加"
+git push
+
+
+
+
+
+基本のREADME
+git add README.md
+git commit -m "内容を追加"
+git push
+
+一括変更
+git add .
+git commit -m "内容を変更"
+git push
+
+READMEへの追加文例
+## 実行結果サンプル
+![空気抵抗のある斜方投射]
+(写真のやつの名前.png)
+
+名前の変え方
+git add 旧名.py 新名.py
+git commit -m "旧名.pyを新名.pyに変更"
+git push
+
+新時代はこれ
+git add images/名前.png(名前.png)
+git commit -m "写真を追加"
+git push
+
+
+
