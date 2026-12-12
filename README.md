@@ -25,8 +25,4 @@
 
 ---
 
-## 📁 Directory Structure / ディレクトリ構成（予定）
-├── basics/          # NumPy・SciPy・確率分布などの基礎演習
-├── models/          # ニュースベンダー・オーバーブッキング等の数理モデル実装
-├── dynamic_pricing/ # 動的計画法・時系列シミュレーション
-└── notebooks/       # 実験ログ・可視化用ノートブック
+
