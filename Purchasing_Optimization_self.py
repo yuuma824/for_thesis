@@ -51,7 +51,7 @@ if theory_best_unit_num is None:
 
 
 print(f"臨界分位点 (Critical Fractile): {critical_fractile:.3f}")
-print(f"【シミュレーション解】最適仕入れ数: {then_unit_num}個 / 期待利益: {best_mean_neat_profits:,.0f}円")
+print(f"【シミュレーション解】最適仕入れ数: {then_unit_num}個 / 期待利益: {best_mean_neat_profits:,.0f}万円")
 print(f"【理論解】  最適仕入れ数: {theory_best_unit_num}個")
 
 

@@ -16,7 +16,7 @@ git push
 
 一括変更
 git add .
-git commit -m "内容を変更"
+git commit -m "内容を追加"
 git push
 
 READMEへの追加文例
