@@ -3,8 +3,10 @@ git add "Airline_Overbooking_Simulation_(Monte_Carlo)_self.py"
 git commit -m "コードを追加"
 git push
 
-
-
+Live_Merch_Inventory_Optimization_self
+git add "Live_Merch_Inventory_Optimization_self.py"
+git commit -m "コードを追加"
+git push
 
 
 基本のREADME
@@ -33,4 +35,9 @@ git commit -m "写真を追加"
 git push
 
 
+Live_Merch_Inventory_Optimization_self
 
+
+git add images/Live_Merch_Inventory_Optimization_self.png
+git commit -m "写真を追加"
+git push

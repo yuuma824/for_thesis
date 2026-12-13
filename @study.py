@@ -3,8 +3,10 @@ import matplotlib.pyplot as plt
 
 
 n,p,size,key,default= 0
-sell_range = np.arange(100, 120)
-simulate_profit=0
+sell_range = np.arange(100, 120) #100~120
+simulate_profit,tickets_range,mean_profits,std_profits=0
+def simulate_profit(x):
+    return x**2
 
 D = {}#辞書
 A = []#配列
@@ -17,14 +19,9 @@ np.mean()#平均
 A.append(3)#3を配列に追加
 
 
-my_list = [100, 101, 100, 102, 101]
-step1 = set(my_list)   # 集合に変換 → 重複が消える: {100, 101, 102}
-step2 = list(step1)    # リストに戻す → [100, 101, 102]
-
-
 #辞書
 profit_map = {100: 500000, 101: 504000, 102: 507000}
-profit_map.get(100)#で値得る
+profit_map.get(100)#で値得る 500000
 101 in profit_map #True
 
 profit_map = {
@@ -81,10 +78,12 @@ best_n = sell_range[best_idx]
 x = np.linspace(0, 10, 100)
 y = np.sin(x)
 plt.plot(x, y, label='sin(x)')
+
 # 1. 垂直線（x = 5 の位置に赤い破線）
 plt.axvline(x=5, color='red', linestyle='--', linewidth=1.5, label='x = 5')
 # 2. 水平線（y = 0 の位置に黒い実線）
 plt.axhline(y=0, color='black', linewidth=1)
+
 # 3. 垂直の帯（x = 2 〜 4 の範囲を薄い緑で塗りつぶし）
 plt.axvspan(xmin=2, xmax=4, color='green', alpha=0.2, label='注目区間')
 # 4. 水平の帯（y = 0.5 〜 1.0 の範囲を薄いオレンジで塗りつぶし）
@@ -103,3 +102,27 @@ plt.show()
 • ,. 3桁ごとにカンマ（,）を入れる指定。
 • .0. 小数点以下の桁数を 0 桁にする指定（四捨五入されて整数っぽく見える）。
 • f. 小数（浮動小数点数、float）として整形する指定。"""
+
+
+#ここまで12.12
+#タプル
+mean_val, std_val = (900000.0, 29800.0)
+print(mean_val)  # 900000.0
+print(std_val)   # 29800.0
+
+
+# 二項分布：試行回数 n=10、成功確率 p=0.5 で 1000個サンプル生成
+b_samples = np.random.binomial(n=10, p=0.5, size=1000)
+# ポアソン分布：平均発生回数 lam=3.0 で 1000個サンプル生成
+p_samples = np.random.poisson(lam=3.0, size=1000)
+
+
+# ±1σ のリスク帯を塗りつぶし
+plt.fill_between(
+    tickets_range,
+    mean_profits - std_profits,
+    mean_profits + std_profits,
+    color='skyblue',
+    alpha=0.35,
+    label='Risk Band (±1 SD)'
+)
