@@ -1,4 +1,6 @@
-#Creating_an_Optimal_Price_Table_Using_DP
+#航空券のダイナミック・プライシング DPによる最適価格テーブルの作成
+#Dynamic_Programming_and_Bellman_Equation
+
 import numpy as np
 import matplotlib.pyplot as plt
 

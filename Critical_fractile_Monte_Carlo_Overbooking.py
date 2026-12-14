@@ -1,4 +1,7 @@
-import numpy as np#Airline_Overbooking_Simulation_Risk Visualization
+#Airline Overbooking Simulation Risk Visualization
+#航空機オーバーブッキングの(シミュレーション vs 理論解) ,リスク可視化
+
+import numpy as np
 import matplotlib.pyplot as plt
 from scipy.stats import binom
 

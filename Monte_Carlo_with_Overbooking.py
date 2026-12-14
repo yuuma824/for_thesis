@@ -1,4 +1,7 @@
-import numpy as np #Airline_Overbooking_Simulation_(Monte_Carlo)
+#Airline_Overbooking_Simulation_(Monte_Carlo)
+#チケットを100枚〜120枚まで売ったときの、1万回フライトの平均利益
+
+import numpy as np 
 import matplotlib.pyplot as plt
 
 SEATS = 100

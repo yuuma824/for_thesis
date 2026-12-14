@@ -1,4 +1,7 @@
-import numpy as np #Purchasing_Optimization_self
+#Purchasing_Optimization_self
+#高級駅弁の仕入れ最適化
+
+import numpy as np 
 import matplotlib.pyplot as plt
 from scipy.stats import poisson
 

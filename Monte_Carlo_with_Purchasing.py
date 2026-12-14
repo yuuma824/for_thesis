@@ -1,4 +1,7 @@
-import numpy as np #Live_Merch_Inventory_Optimization_self
+#Live_Merch_Inventory_Optimization_self
+#ライブにおけるグッズの最適な仕入れ枚数
+
+import numpy as np 
 import matplotlib.pyplot as plt#最適な仕入れ枚数
 
 ATTENDEES = 200 #ファン200人

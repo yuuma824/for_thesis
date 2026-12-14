@@ -1,4 +1,4 @@
-# Optimizing the Allocation of "Rain Guarantee FastPasses" at Theme Parks
+#https://gemini.google.com/app/fc9978a266f2d79f
 import numpy as np 
 import matplotlib.pyplot as plt
 from scipy.stats import binom
