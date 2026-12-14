@@ -35,7 +35,7 @@ then_unit_num  = unit_num[best_idx]
 # 臨界分位点の計算: p = P(X≦n): P(買う人数X ≦ 仕入れ個数n) の確率 (= n+1個目が売れ残る確率)どこまでなら仕入れても得か
 profit_per_1 = SELL_PRICE - COST
 loss_per_1 = COST + DIS_COST
-critical_fractile = profit_per_1 / (profit_per_1 + loss_per_1)  # 0.375
+critical_fractile = profit_per_1 / (profit_per_1 + loss_per_1)  # 0.375 , 600(1-p)-1000p > 0
 # 0.375 (p = P(X≦n) ≦ 0.375 の間は＋1で仕入れて得)
 
 #理論値計算 仕入れ数増えるほどP(X≦n)は大きくなる
