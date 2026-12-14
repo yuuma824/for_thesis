@@ -4,9 +4,13 @@ import matplotlib.pyplot as plt
 
 n,p,size,key,default= 0
 sell_range = np.arange(100, 120) #100~120
-simulate_profit,tickets_range,mean_profits,std_profits=0
+TOTAL_STEPS,MAX_SEATS,optimal_price,simulate_profit,tickets_range,mean_profits,std_profits=0
 def simulate_profit(x):
     return x**2
+fig, ax = plt.subplots(figsize=(9, 5))
+
+
+
 
 D = {}#辞書
 A = []#配列
@@ -126,3 +130,19 @@ plt.fill_between(
     alpha=0.35,
     label='Risk Band (±1 SD)'
 )
+
+#ここまで12.13
+
+im = ax.imshow(
+    optimal_price[1:, 1:],
+    origin="lower",
+    aspect="auto",
+    cmap="YlOrRd",
+    extent=[0.5, MAX_SEATS + 0.5, 0.5, TOTAL_STEPS + 0.5],
+) #(左端, 右端, 下端, 上端）
+
+"""
+ origin="lower"（上下の向きを反転）
+• imshow はもともと「写真や画像」を表示する関数なので、デフォルト（"upper"）だと配列の最初の行（t=1）が一番上に描かれてしまいます。
+• "lower" を指定することで、普通の数学のグラフと同じように左下をスタート（t=1, x=1）にして、上に行くほど残り時間 t が増える配置に直しています。
+"""
