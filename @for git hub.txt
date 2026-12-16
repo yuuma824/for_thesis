@@ -16,7 +16,7 @@ git push
 
 一括変更
 git add .
-git commit -m "内容を追加"
+git commit -m "内容を変更"
 git push
 
 READMEへの追加文例
@@ -41,3 +41,11 @@ Live_Merch_Inventory_Optimization_self
 git add images/Live_Merch_Inventory_Optimization_self.png
 git commit -m "写真を追加"
 git push
+
+
+git init
+git add for_thesis
+git commit -m "初回コミット"
+git branch -M main
+git remote add origin https://github.com/yuuma824/for_thesis
+git push -u origin main

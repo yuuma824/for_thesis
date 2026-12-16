@@ -146,3 +146,18 @@ im = ax.imshow(
 • imshow はもともと「写真や画像」を表示する関数なので、デフォルト（"upper"）だと配列の最初の行（t=1）が一番上に描かれてしまいます。
 • "lower" を指定することで、普通の数学のグラフと同じように左下をスタート（t=1, x=1）にして、上に行くほど残り時間 t が増える配置に直しています。
 """
+
+
+#枠からはみ出る「ヒゲ（目盛り線）」を消す
+ax.tick_params(which="both", length=0)
+
+#マスの境目に目盛り
+ax.set_xticks(np.arange(0.5, MAX_SEATS + 1, 1), minor=True)
+ax.set_yticks(np.arange(0.5, TOTAL_STEPS + 1, 1), minor=True)
+
+#境目に実線、マス中央の線は消す
+ax.grid(which="minor", color="gray", linestyle="-", linewidth=0.5, alpha=0.6)
+ax.grid(which="major", visible=False)
+
+"""• which="minor": ステップ1で仕込んだ 0.5, 1.5... の位置（＝マスの境界線）にだけ、薄いグレーの実線を引きます。
+• which="major", visible=False: デフォルトの主目盛り（1, 2, 3... ＝マスのど真ん中）に引かれようとする線をオフにします。これがないとマスが十字に真っ二つに割れてしまいます。"""

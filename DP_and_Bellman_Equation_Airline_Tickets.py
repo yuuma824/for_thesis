@@ -1,4 +1,4 @@
-#航空券のダイナミック・プライシング DPによる最適価格テーブルの作成
+#航空券のダイナミックプライシング DPによる最適価格テーブルの作成
 #Dynamic_Programming_and_Bellman_Equation
 
 import numpy as np
@@ -8,7 +8,7 @@ MAX_SEATS = 10
 TOTAL_STEPS = 30    
 
 
-PRICES = np.array([1.0, 2.0, 3.0])      
+PRICES = np.array([1.0, 2.0, 3.0])      #万円
 BUY_PROBS = np.array([0.8, 0.45, 0.15]) # 高いほど買われにくい
 
 # 2. DPテーブル（価値関数 V[t, x] と 最適価格政策 policy[t, x]）の初期化
@@ -37,6 +37,7 @@ print(f"販売開始時点（残り{TOTAL_STEPS}期間・残席{MAX_SEATS}席）
 
 
 fig, ax = plt.subplots(figsize=(9, 5))
+
 im = ax.imshow(
     optimal_price[1:, 1:],
     origin="lower",
@@ -44,6 +45,7 @@ im = ax.imshow(
     cmap="YlOrRd",
     extent=[0.5, MAX_SEATS + 0.5, 0.5, TOTAL_STEPS + 0.5],
 )
+
 plt.colorbar(im, ticks=PRICES, label="Optimal Price (10,000 JPY)")
 
 plt.title("Dynamic Pricing Policy via Bellman Equation")
