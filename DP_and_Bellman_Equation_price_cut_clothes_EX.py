@@ -23,7 +23,7 @@ def solve_dp(disposal_cost):
             expected_values = (BUY_PROBS * (PRICES + V[t - 1, x - 1]) + (1.0 - BUY_PROBS) * V[t - 1, x])
 
             best_idx = np.argmax(expected_values)
-            
+
             V[t, x] = expected_values[best_idx]
             optimal_price[t, x] = PRICES[best_idx]
             
@@ -35,7 +35,7 @@ V_with_cost, policy_with_cost = solve_dp(disposal_cost=0.5)
 print(f"【処分コストなし】最大期待利益 (t=20, x=15): {V_no_cost[TOTAL_STEPS, MAX_ITEMS]:.2f} 万円")
 print(f"【処分コストあり】最大期待利益 (t=20, x=15): {V_with_cost[TOTAL_STEPS, MAX_ITEMS]:.2f} 万円")
 
-# 2つのグラフを左右（1行2列）に並べて描画
+
 fig, axes = plt.subplots(1, 2, figsize=(15, 6), sharey=True)
 
 titles = ["No Disposal Cost (V[0, x] = 0)", "With Disposal Cost (V[0, x] = -0.5x)"]
@@ -54,7 +54,6 @@ for ax, title, policy in zip(axes, titles, policies):
     ax.set_title(title)
     ax.set_xlabel("Remaining Stocks (x)")
     
-    # 目盛りとマス目の境界線（あなたが作った綺麗なスタイルをそのまま適用！）
     ax.set_xticks(np.arange(1, MAX_ITEMS + 1, 1))
     ax.set_yticks(np.arange(1, TOTAL_STEPS + 1, 1))
 
