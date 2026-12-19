@@ -14,7 +14,7 @@ MEAN_DEMAND_HIGH = 40   # ビジネス客の平均需要
 MEAN_DEMAND_LOW = 90    # 早割客の平均需要
 N_SIMULATIONS = 50000   
 
-# 2. 早割の販売上限の期待利益シミュレーション
+# 2. 早割の販売上限の期待利益シミュレーション,引数枠の早割り用の席用意
 def simulate_capacity_control(booking_limit):
     
     d_low = rng.poisson(lam=MEAN_DEMAND_LOW, size=N_SIMULATIONS)
@@ -49,7 +49,7 @@ ratio = P_LOW / P_HIGH  # 1/3 ≈ 0.333
 protection_level = 0
 for y in range(1, TOTAL_SEATS + 1):
     prob_at_least_y = 1.0 - poisson.cdf(y - 1, mu=MEAN_DEMAND_HIGH)
-    if prob_at_least_y > ratio:
+    if prob_at_least_y > ratio:  #cdf F(x)=P(D≦X)
         protection_level = y
 
 theory_best_b = TOTAL_SEATS - protection_level
